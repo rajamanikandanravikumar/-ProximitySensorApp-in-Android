@@ -234,8 +234,11 @@ public class MainActivity extends ComponentActivity implements SensorEventListen
 
 <img width="303" height="632" alt="Screenshot 2026-11-30 160239" src="https://github.com/user-attachments/assets/8d660f47-069e-42c2-b311-a4b3f523fe88" />
 
+<br>
 
 <img width="720" height="1600" alt="WhatsApp Image 2026-11-30 at 4 04 23 PM" src="https://github.com/user-attachments/assets/44769154-88b1-4b0b-a8b0-f10fb30aab26" />
+
+<br>
 
 <img width="720" height="1600" alt="WhatsApp Image 2026-11-30 at 4 09 38 PM" src="https://github.com/user-attachments/assets/3498922e-7f03-47ec-86db-32f6c1474546" />
 
